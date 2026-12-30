@@ -1,7 +1,7 @@
 [![Ahmad Ashraf Galal — Backend & AI Engineer. Visit my portfolio.](assets/cairo.svg)](https://ahmadashraf.site/)
 
 <p align="center">
-  <a href="https://ahmadashraf.site/#stack"><img src="assets/stack.svg" width="420" alt="Tech stack: Python, Django, FastAPI, Facebook Graph API, Webhooks, PostgreSQL, SQL Server, LangChain, OpenAI API, Gemini API, FAISS, ChromaDB, TensorFlow, scikit-learn, OpenCV, Redis, Celery, n8n, Docker, Git, GitHub"></a>
+  <a href="https://ahmadashraf.site/#stack"><img src="assets/tech-grid.svg" width="420" alt="Tech stack: Python, Django, FastAPI, Facebook Graph API, Webhooks, PostgreSQL, SQL Server, LangChain, OpenAI API, Gemini API, FAISS, ChromaDB, TensorFlow, scikit-learn, OpenCV, Redis, Celery, n8n, Docker, Git, GitHub"></a>
 </p>
 
 <p align="center"><strong>Backend &amp; APIs &nbsp; · &nbsp; AI &amp; search &nbsp; · &nbsp; Automation</strong></p>
